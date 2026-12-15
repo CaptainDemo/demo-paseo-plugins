@@ -1,0 +1,50 @@
+[
+  {
+    "name": "ZedObaia/paseo-plugins",
+    "url": "https://github.com/ZedObaia/paseo-plugins",
+    "commit": "80807e59eda9f7e4b5726a941e689769b1111a6e",
+    "license": "MIT",
+    "focus": "多插件独立锁文件、自动获取与截止时间",
+    "modules": [
+      "plugins/auto-fetch/server/fetcher.ts",
+      "plugins/auto-fetch/server/deadline.ts",
+      "plugins/auto-fetch/server/runtime.test.ts"
+    ]
+  },
+  {
+    "name": "jjayjackie/GitFlux",
+    "url": "https://github.com/jjayjackie/GitFlux",
+    "commit": "f5d874a7132bbd03c84a6e682a9d8aa015518811",
+    "license": "MIT",
+    "focus": "同步工具栏、交互状态与端到端测试",
+    "modules": [
+      "client/views/toolbar/SyncActions.tsx",
+      "client/views/toolbar/useSync.ts",
+      "e2e/flows.spec.ts"
+    ]
+  },
+  {
+    "name": "stevezheng/paseo-better-git",
+    "url": "https://github.com/stevezheng/paseo-better-git",
+    "commit": "60a3afb1725c3a639a34cf028aa49bb76ff965bd",
+    "license": "MIT",
+    "focus": "同步动作、工作树监测与回归测试",
+    "modules": [
+      "server/git-sync.ts",
+      "server/working-tree-watch.ts",
+      "server/git-actions.test.ts"
+    ]
+  },
+  {
+    "name": "xiaodadaxiao/paseo-git-panel",
+    "url": "https://github.com/xiaodadaxiao/paseo-git-panel",
+    "commit": "6c6a6145a389e0a51103b61db61e903606d17490",
+    "license": "MIT",
+    "focus": "客户端面板、Git 服务与共享契约",
+    "modules": [
+      "client/panels",
+      "server/git",
+      "shared/contracts.ts"
+    ]
+  }
+]

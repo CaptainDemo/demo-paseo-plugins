@@ -1,0 +1,14 @@
+{
+  "name": "demo-paseo-plugins",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "plugin:list": "node scripts/plugin.mjs list",
+    "plugin:check": "node scripts/plugin.mjs check",
+    "plugin:check-all": "node scripts/plugin.mjs check-all",
+    "plugin:install": "node scripts/plugin.mjs install",
+    "plugin:reload": "node scripts/plugin.mjs reload"
+  }
+}

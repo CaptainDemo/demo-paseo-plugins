@@ -1,0 +1,8 @@
+{
+  "id": "simple-git-sync",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.21.4"
+  },
+  "name": "Simple Git Sync"
+}

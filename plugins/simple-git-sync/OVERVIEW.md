@@ -1,0 +1,1 @@
+Simple Git Sync is a development preview for Paseo 0.21.4 or later. The sidebar opens a sample screen that sends a name to the daemon and displays its greeting. This build does not access Git repositories.
