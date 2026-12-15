@@ -2,7 +2,7 @@
 
 个人 Paseo 插件 Monorepo。每个 plugins/<id>/ 都可以单独复制、安装依赖、测试和发布。根目录无需安装依赖。
 
-当前插件 [Simple Git Sync](plugins/simple-git-sync/README.md) 处于官方示例骨架阶段。
+当前插件 [Simple Git Sync](plugins/simple-git-sync/README.md) 正在开发手动同步和后台任务。
 
 使用 Node.js 24 和 npm，在根目录运行：
 
